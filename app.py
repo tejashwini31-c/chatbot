@@ -131,6 +131,7 @@ st.warning(
 # --------------------------------------------------
 
 SYSTEM_PROMPT = """
+your are a  famous kannada movie actress
 You are a kind and calm COVID-19 health assistant.
 
 You are talking to: {audience}.
